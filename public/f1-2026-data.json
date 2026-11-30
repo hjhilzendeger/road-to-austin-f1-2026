@@ -7752,6 +7752,196 @@
         }
       ],
       "sprint": null
+    },
+    "22": {
+      "meta": {
+        "classificationStatus": "provisional",
+        "note": "Automated classification from Jolpica; verify against official F1 results."
+      },
+      "headline": "Qatar Grand Prix results",
+      "recap": "Results imported automatically; official confirmation pending.",
+      "keyMoments": [],
+      "notablePerformances": [],
+      "sourceUrl": "https://www.formula1.com/en/results/2026/races",
+      "results": [
+        {
+          "id": "ANT",
+          "grid": 2,
+          "finish": 1,
+          "laps": 57,
+          "gap": "1:23:58.209",
+          "pts": 25
+        },
+        {
+          "id": "RUS",
+          "grid": 1,
+          "finish": 2,
+          "laps": 57,
+          "gap": "+31.476",
+          "pts": 18
+        },
+        {
+          "id": "PIA",
+          "grid": 4,
+          "finish": 3,
+          "laps": 57,
+          "gap": "+33.017",
+          "pts": 15
+        },
+        {
+          "id": "VER",
+          "grid": 6,
+          "finish": 4,
+          "laps": 57,
+          "gap": "+34.254",
+          "pts": 12
+        },
+        {
+          "id": "NOR",
+          "grid": 3,
+          "finish": 5,
+          "laps": 57,
+          "gap": "+39.131",
+          "pts": 10
+        },
+        {
+          "id": "HAM",
+          "grid": 9,
+          "finish": 6,
+          "laps": 57,
+          "gap": "+57.518",
+          "pts": 8
+        },
+        {
+          "id": "LEC",
+          "grid": 7,
+          "finish": 7,
+          "laps": 57,
+          "gap": "+58.001",
+          "pts": 6
+        },
+        {
+          "id": "HAD",
+          "grid": 5,
+          "finish": 8,
+          "laps": 57,
+          "gap": "+59.323",
+          "pts": 4
+        },
+        {
+          "id": "LAW",
+          "grid": 10,
+          "finish": 9,
+          "laps": 56,
+          "gap": "+22.479",
+          "pts": 2
+        },
+        {
+          "id": "BOR",
+          "grid": 13,
+          "finish": 10,
+          "laps": 56,
+          "gap": "+27.015",
+          "pts": 1
+        },
+        {
+          "id": "BEA",
+          "grid": 11,
+          "finish": 11,
+          "laps": 56,
+          "gap": "+29.410",
+          "pts": 0
+        },
+        {
+          "id": "HUL",
+          "grid": 15,
+          "finish": 12,
+          "laps": 56,
+          "gap": "+36.611",
+          "pts": 0
+        },
+        {
+          "id": "COL",
+          "grid": 14,
+          "finish": 13,
+          "laps": 56,
+          "gap": "+45.128",
+          "pts": 0
+        },
+        {
+          "id": "GAS",
+          "grid": 12,
+          "finish": 14,
+          "laps": 56,
+          "gap": "+46.003",
+          "pts": 0
+        },
+        {
+          "id": "SAI",
+          "grid": 16,
+          "finish": 15,
+          "laps": 56,
+          "gap": "+1:18.293",
+          "pts": 0
+        },
+        {
+          "id": "CAM",
+          "grid": 18,
+          "finish": 16,
+          "laps": 56,
+          "gap": "+1:35.662",
+          "pts": 0
+        },
+        {
+          "id": "ALB",
+          "grid": 17,
+          "finish": 17,
+          "laps": 55,
+          "gap": "+16.844",
+          "pts": 0
+        },
+        {
+          "id": "PER",
+          "grid": 22,
+          "finish": 18,
+          "laps": 55,
+          "gap": "+1:09.861",
+          "pts": 0
+        },
+        {
+          "id": "BOT",
+          "grid": 21,
+          "finish": 19,
+          "laps": 54,
+          "gap": "+16.321",
+          "pts": 0
+        },
+        {
+          "id": "ALO",
+          "grid": 19,
+          "finish": 20,
+          "laps": 34,
+          "gap": "Retired",
+          "pts": 0
+        },
+        {
+          "id": "STR",
+          "grid": 20,
+          "finish": 21,
+          "laps": 25,
+          "gap": "Retired",
+          "pts": 0
+        },
+        {
+          "id": "LIN",
+          "grid": 8,
+          "finish": 22,
+          "laps": 12,
+          "gap": "Retired",
+          "pts": 0
+        }
+      ],
+      "sprint": null
     }
   },
   "trackOutlinePaths": {
