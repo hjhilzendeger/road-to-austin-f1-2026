@@ -7979,19 +7979,19 @@
           "pts": 15
         },
         {
-          "id": "NOR",
-          "grid": 7,
+          "id": "RUS",
+          "grid": 3,
           "finish": 4,
           "laps": 58,
-          "gap": "+8.790",
+          "gap": "+9.533",
           "pts": 12
         },
         {
-          "id": "RUS",
-          "grid": 3,
+          "id": "NOR",
+          "grid": 7,
           "finish": 5,
           "laps": 58,
-          "gap": "+9.533",
+          "gap": "+13.790",
           "pts": 10
         },
         {
